@@ -1,0 +1,12 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background: #0b0f14;
+}
+
+body {
+  font-family: 'Pixelify Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: none;
+}
