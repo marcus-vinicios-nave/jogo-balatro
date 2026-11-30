@@ -90,7 +90,6 @@ export default function BalatroMenu({
   onProfile = () => {},
 }) {
   const [langIndex, setLangIndex] = useState(0);
-  const mid = Math.floor(title.length / 2);
 
   return (
     <div className="bm-root">
